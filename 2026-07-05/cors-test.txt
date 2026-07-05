@@ -1,0 +1,18 @@
+OK: http://api.truelayer-sandbox.com | 
+OK: http://api.truelayer.com | 
+OK: http://app.truelayer-sandbox.com | 
+OK: http://app.truelayer.com | 
+OK: http://auth.truelayer-sandbox.com | 
+OK: http://auth.truelayer.com | 
+OK: http://console.truelayer.com | 
+OK: http://docs.truelayer.com | 
+OK: http://webhooks.truelayer.com | 
+VULN: https://api.truelayer-sandbox.com | access-control-allow-origin: * | 
+VULN: https://api.truelayer.com | access-control-allow-origin: * | 
+OK: https://app.truelayer-sandbox.com | 
+OK: https://app.truelayer.com | 
+OK: https://auth.truelayer-sandbox.com | 
+OK: https://auth.truelayer.com | 
+OK: https://console.truelayer.com | 
+OK: https://docs.truelayer.com | 
+OK: https://webhooks.truelayer.com | 
